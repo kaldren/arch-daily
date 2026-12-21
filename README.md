@@ -12,6 +12,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | :--- | :--- | :--- |
 | 01 | [Data and analytics](#01-data-and-analytics) | How raw records become trustworthy reports |
 | 02 | [AI and machine learning](#02-ai-and-machine-learning) | How applications use models to help people make decisions |
+| 03 | [Messaging and integration](#03-messaging-and-integration) | How applications share events and work at different speeds |
 
 **Find a lesson** · [Service index](#service-index) · [Browse by date](#daily-lessons)
 
@@ -28,20 +29,29 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | :--- | :--- | :--- |
 | [Amazon Bedrock](aws-gcp/2026/12/2026-12-21-intro.md) | How can a support agent catch up on 18 messages? | AWS with Google Cloud comparison |
 
+## 03 Messaging and integration
+
+| Service | Business question | Platform |
+| :--- | :--- | :--- |
+| [Pub/Sub](aws-gcp/2026/12/2026-12-21.md) | Can a theatre keep selling tickets when email goes down? | Google Cloud with AWS comparison |
+
 ## Service index
 
 | Service | Read about |
 | :--- | :--- |
 | Amazon Bedrock | [Summarizing support conversations](aws-gcp/2026/12/2026-12-21-intro.md) |
+| Amazon Simple Notification Service (Amazon SNS) | [AWS comparison in the Pub/Sub lesson · sending each booking to multiple queues](aws-gcp/2026/12/2026-12-21.md) |
+| Amazon Simple Queue Service (Amazon SQS) | [AWS comparison in the Pub/Sub lesson · keeping a separate backlog per application](aws-gcp/2026/12/2026-12-21.md) |
 | Azure Databricks | [Removing duplicate receipts](azure/2026/12/2026-12-21-intro.md) |
 | Gemini platform | [Google Cloud comparison in the Amazon Bedrock lesson](aws-gcp/2026/12/2026-12-21-intro.md) |
 | Microsoft Fabric | [Measuring on-time delivery by order and by box](azure/2026/12/2026-12-21.md) |
+| Pub/Sub | [Keeping ticket sales moving during an email outage](aws-gcp/2026/12/2026-12-21.md) |
 
 ## Daily lessons
 
 | Date | Azure & Microsoft | AWS & Google Cloud |
 | :--- | :--- | :--- |
-| 2026-12-21 | [Microsoft Fabric](azure/2026/12/2026-12-21.md) | — |
+| 2026-12-21 | [Microsoft Fabric](azure/2026/12/2026-12-21.md) | [Pub/Sub](aws-gcp/2026/12/2026-12-21.md) |
 | 2026-12-21 · Opening lessons | [Azure Databricks](azure/2026/12/2026-12-21-intro.md) | [Amazon Bedrock](aws-gcp/2026/12/2026-12-21-intro.md) |
 
 [Back to contents](#contents)
