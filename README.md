@@ -1,12 +1,44 @@
 # Arch Daily
 
-Two short architecture lessons a day. Each explains what a service does, why a business might choose it, and when a simpler option would work. Follow the boxes to see how data moves through a fictional company.
+*A field guide to enterprise cloud architecture*
 
-**Azure & Microsoft** covers Azure, Fabric, Power Platform, Dynamics 365 and partner tools.
+Each lesson takes about a minute. Follow a business problem through a simple diagram, then see when the service earns its place and when a simpler option will do.
 
-**AWS & Google Cloud** explores one cloud service and compares it with the closest fit on the other platform.
+**Start reading** · [Azure Databricks](azure/2026/12/2026-12-21-intro.md) · [Amazon Bedrock](aws-gcp/2026/12/2026-12-21-intro.md)
+
+## Contents
+
+| Chapter | Topic | What you'll learn |
+| :--- | :--- | :--- |
+| 01 | [Data and analytics](#01-data-and-analytics) | How raw records become trustworthy reports |
+| 02 | [AI and machine learning](#02-ai-and-machine-learning) | How applications use models to help people make decisions |
+
+**Find a lesson** · [Service index](#service-index) · [Browse by date](#daily-lessons)
+
+## 01 Data and analytics
+
+| Service | Business question | Platform |
+| :--- | :--- | :--- |
+| [Azure Databricks](azure/2026/12/2026-12-21-intro.md) | Why did grocery sales double overnight? | Azure |
+
+## 02 AI and machine learning
+
+| Service | Business question | Platform |
+| :--- | :--- | :--- |
+| [Amazon Bedrock](aws-gcp/2026/12/2026-12-21-intro.md) | How can a support agent catch up on 18 messages? | AWS with Google Cloud comparison |
+
+## Service index
+
+| Service | Read about |
+| :--- | :--- |
+| Amazon Bedrock | [Summarizing support conversations](aws-gcp/2026/12/2026-12-21-intro.md) |
+| Azure Databricks | [Removing duplicate receipts](azure/2026/12/2026-12-21-intro.md) |
+| Vertex AI | [Google Cloud comparison in the Amazon Bedrock lesson](aws-gcp/2026/12/2026-12-21-intro.md) |
 
 ## Daily lessons
 
 | Date | Azure & Microsoft | AWS & Google Cloud |
-| --- | --- | --- |
+| :--- | :--- | :--- |
+| 2026-12-21 · Opening lessons | [Azure Databricks](azure/2026/12/2026-12-21-intro.md) | [Amazon Bedrock](aws-gcp/2026/12/2026-12-21-intro.md) |
+
+[Back to contents](#contents)
