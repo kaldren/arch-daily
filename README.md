@@ -20,6 +20,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Service | Business question | Platform |
 | :--- | :--- | :--- |
 | [Azure Databricks](azure/2026/12/2026-12-21-intro.md) | Why did grocery sales double overnight? | Azure |
+| [Microsoft Fabric](azure/2026/12/2026-12-21.md) | Why did the courier report 98% on time while the supplier reported 80%? | Microsoft Fabric |
 
 ## 02 AI and machine learning
 
@@ -34,11 +35,13 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Amazon Bedrock | [Summarizing support conversations](aws-gcp/2026/12/2026-12-21-intro.md) |
 | Azure Databricks | [Removing duplicate receipts](azure/2026/12/2026-12-21-intro.md) |
 | Gemini platform | [Google Cloud comparison in the Amazon Bedrock lesson](aws-gcp/2026/12/2026-12-21-intro.md) |
+| Microsoft Fabric | [Measuring on-time delivery by order and by box](azure/2026/12/2026-12-21.md) |
 
 ## Daily lessons
 
 | Date | Azure & Microsoft | AWS & Google Cloud |
 | :--- | :--- | :--- |
+| 2026-12-21 | [Microsoft Fabric](azure/2026/12/2026-12-21.md) | — |
 | 2026-12-21 · Opening lessons | [Azure Databricks](azure/2026/12/2026-12-21-intro.md) | [Amazon Bedrock](aws-gcp/2026/12/2026-12-21-intro.md) |
 
 [Back to contents](#contents)
