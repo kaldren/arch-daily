@@ -2,7 +2,7 @@
 
 *A field guide to enterprise cloud architecture*
 
-Each lesson takes about a minute. Follow a business problem through a simple diagram, then see when the service earns its place and when a simpler option will do.
+Each lesson takes up to five minutes. Follow a fictional business through a simple diagram, see what can go wrong, and learn when a simpler solution will do. Each lesson links to the provider’s documentation.
 
 **Start reading** · [Azure Databricks](azure/2026/12/2026-12-21-intro.md) · [Amazon Bedrock](aws-gcp/2026/12/2026-12-21-intro.md)
 
@@ -33,7 +33,7 @@ Each lesson takes about a minute. Follow a business problem through a simple dia
 | :--- | :--- |
 | Amazon Bedrock | [Summarizing support conversations](aws-gcp/2026/12/2026-12-21-intro.md) |
 | Azure Databricks | [Removing duplicate receipts](azure/2026/12/2026-12-21-intro.md) |
-| Vertex AI | [Google Cloud comparison in the Amazon Bedrock lesson](aws-gcp/2026/12/2026-12-21-intro.md) |
+| Gemini platform | [Google Cloud comparison in the Amazon Bedrock lesson](aws-gcp/2026/12/2026-12-21-intro.md) |
 
 ## Daily lessons
 
