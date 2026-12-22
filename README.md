@@ -13,6 +13,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | 01 | [Data and analytics](#01-data-and-analytics) | How raw records become trustworthy reports |
 | 02 | [AI and machine learning](#02-ai-and-machine-learning) | How applications use models to help people make decisions |
 | 03 | [Messaging and integration](#03-messaging-and-integration) | How applications share events and work at different speeds |
+| 04 | [Databases and storage](#04-databases-and-storage) | How applications store records and handle competing updates |
 
 **Find a lesson** · [Service index](#service-index) · [Browse by date](#daily-lessons)
 
@@ -36,16 +37,24 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | [Pub/Sub](aws-gcp/2026/12/2026-12-21.md) | Can a theatre keep selling tickets when email goes down? | Google Cloud with AWS comparison |
 | [Apache Kafka on Azure Event Hubs](azure/2026/12/2026-12-22.md) | How can engineers replay a turbine fault without interrupting live monitoring? | Azure |
 
+## 04 Databases and storage
+
+| Service | Business question | Platform |
+| :--- | :--- | :--- |
+| [Amazon DynamoDB](aws-gcp/2026/12/2026-12-22.md) | How can dispatch stop two tow trucks from taking the same job? | AWS with Google Cloud comparison |
+
 ## Service index
 
 | Service | Read about |
 | :--- | :--- |
 | Amazon Bedrock | [Summarizing support conversations](aws-gcp/2026/12/2026-12-21-intro.md) |
+| Amazon DynamoDB | [Using conditional writes to assign a job once](aws-gcp/2026/12/2026-12-22.md) |
 | Amazon Simple Notification Service (Amazon SNS) | [AWS comparison in the Pub/Sub lesson · sending each booking to multiple queues](aws-gcp/2026/12/2026-12-21.md) |
 | Amazon Simple Queue Service (Amazon SQS) | [AWS comparison in the Pub/Sub lesson · keeping a separate backlog per application](aws-gcp/2026/12/2026-12-21.md) |
 | Apache Kafka | [Replaying wind turbine readings on Azure](azure/2026/12/2026-12-22.md) |
 | Azure Databricks | [Removing duplicate receipts](azure/2026/12/2026-12-21-intro.md) |
 | Azure Event Hubs | [Keeping live monitoring and historical replay independent](azure/2026/12/2026-12-22.md) |
+| Firestore | [Google Cloud comparison in the Amazon DynamoDB lesson · handling competing claims with a transaction](aws-gcp/2026/12/2026-12-22.md) |
 | Gemini platform | [Google Cloud comparison in the Amazon Bedrock lesson](aws-gcp/2026/12/2026-12-21-intro.md) |
 | Microsoft Fabric | [Measuring on-time delivery by order and by box](azure/2026/12/2026-12-21.md) |
 | Pub/Sub | [Keeping ticket sales moving during an email outage](aws-gcp/2026/12/2026-12-21.md) |
@@ -54,7 +63,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 
 | Date | Azure & Microsoft | AWS & Google Cloud |
 | :--- | :--- | :--- |
-| 2026-12-22 | [Apache Kafka on Azure Event Hubs](azure/2026/12/2026-12-22.md) | — |
+| 2026-12-22 | [Apache Kafka on Azure Event Hubs](azure/2026/12/2026-12-22.md) | [Amazon DynamoDB](aws-gcp/2026/12/2026-12-22.md) |
 | 2026-12-21 | [Microsoft Fabric](azure/2026/12/2026-12-21.md) | [Pub/Sub](aws-gcp/2026/12/2026-12-21.md) |
 | 2026-12-21 · Opening lessons | [Azure Databricks](azure/2026/12/2026-12-21-intro.md) | [Amazon Bedrock](aws-gcp/2026/12/2026-12-21-intro.md) |
 
