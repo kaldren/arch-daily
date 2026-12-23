@@ -14,6 +14,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | 02 | [AI and machine learning](#02-ai-and-machine-learning) | How applications use models to help people make decisions |
 | 03 | [Messaging and integration](#03-messaging-and-integration) | How applications share events and work at different speeds |
 | 04 | [Databases and storage](#04-databases-and-storage) | How applications store records and handle competing updates |
+| 05 | [Business applications and automation](#05-business-applications-and-automation) | How teams coordinate decisions and keep a record of the outcome |
 
 **Find a lesson** · [Service index](#service-index) · [Browse by date](#daily-lessons)
 
@@ -43,6 +44,12 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | :--- | :--- | :--- |
 | [Amazon DynamoDB](aws-gcp/2026/12/2026-12-22.md) | How can dispatch stop two tow trucks from taking the same job? | AWS with Google Cloud comparison |
 
+## 05 Business applications and automation
+
+| Service | Business question | Platform |
+| :--- | :--- | :--- |
+| [Microsoft Power Automate](azure/2026/12/2026-12-23.md) | How can a publisher get two sign-offs on the same artwork before printing? | Microsoft Power Platform |
+
 ## Service index
 
 | Service | Read about |
@@ -57,12 +64,14 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Firestore | [Google Cloud comparison in the Amazon DynamoDB lesson · handling competing claims with a transaction](aws-gcp/2026/12/2026-12-22.md) |
 | Gemini platform | [Google Cloud comparison in the Amazon Bedrock lesson](aws-gcp/2026/12/2026-12-21-intro.md) |
 | Microsoft Fabric | [Measuring on-time delivery by order and by box](azure/2026/12/2026-12-21.md) |
+| Microsoft Power Automate | [Choosing the right approval rule for a print run](azure/2026/12/2026-12-23.md) |
 | Pub/Sub | [Keeping ticket sales moving during an email outage](aws-gcp/2026/12/2026-12-21.md) |
 
 ## Daily lessons
 
 | Date | Azure & Microsoft | AWS & Google Cloud |
 | :--- | :--- | :--- |
+| 2026-12-23 | [Microsoft Power Automate](azure/2026/12/2026-12-23.md) | — |
 | 2026-12-22 | [Apache Kafka on Azure Event Hubs](azure/2026/12/2026-12-22.md) | [Amazon DynamoDB](aws-gcp/2026/12/2026-12-22.md) |
 | 2026-12-21 | [Microsoft Fabric](azure/2026/12/2026-12-21.md) | [Pub/Sub](aws-gcp/2026/12/2026-12-21.md) |
 | 2026-12-21 · Opening lessons | [Azure Databricks](azure/2026/12/2026-12-21-intro.md) | [Amazon Bedrock](aws-gcp/2026/12/2026-12-21-intro.md) |
