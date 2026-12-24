@@ -16,6 +16,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | 04 | [Databases and storage](#04-databases-and-storage) | How applications store records and handle competing updates |
 | 05 | [Business applications and automation](#05-business-applications-and-automation) | How teams coordinate decisions and keep a record of the outcome |
 | 06 | [Compute and batch processing](#06-compute-and-batch-processing) | How to split work across tasks and protect shared systems |
+| 07 | [Security and access](#07-security-and-access) | How applications protect credentials and keep access working |
 
 **Find a lesson** · [Service index](#service-index) · [Browse by date](#daily-lessons)
 
@@ -58,6 +59,12 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | :--- | :--- | :--- |
 | [Cloud Run jobs](aws-gcp/2026/12/2026-12-23.md) | How can 120 bakeries get their plans in 30 minutes without overloading the stock database? | Google Cloud with AWS comparison |
 
+## 07 Security and access
+
+| Service | Business question | Platform |
+| :--- | :--- | :--- |
+| [AWS Secrets Manager](aws-gcp/2026/12/2026-12-24.md) | How can a travel agency change an access key without interrupting ferry searches? | AWS with Google Cloud comparison |
+
 ## Service index
 
 | Service | Read about |
@@ -68,6 +75,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Amazon Simple Queue Service (Amazon SQS) | [AWS comparison in the Pub/Sub lesson · keeping a separate backlog per application](aws-gcp/2026/12/2026-12-21.md) |
 | Apache Kafka | [Replaying wind turbine readings on Azure](azure/2026/12/2026-12-22.md) |
 | AWS Batch | [AWS comparison in the Cloud Run lesson · one child job per bakery](aws-gcp/2026/12/2026-12-23.md) |
+| AWS Secrets Manager | [Rotating a ferry operator’s key without losing fare searches](aws-gcp/2026/12/2026-12-24.md) |
 | Azure Databricks | [Removing duplicate receipts](azure/2026/12/2026-12-21-intro.md) |
 | Azure Event Hubs | [Keeping live monitoring and historical replay independent](azure/2026/12/2026-12-22.md) |
 | Cloud Run | [Running a job across 120 bakeries with limited parallelism](aws-gcp/2026/12/2026-12-23.md) |
@@ -77,12 +85,13 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Microsoft Fabric | [Measuring on-time delivery by order and by box](azure/2026/12/2026-12-21.md) |
 | Microsoft Power Automate | [Choosing the right approval rule for a print run](azure/2026/12/2026-12-23.md) |
 | Pub/Sub | [Keeping ticket sales moving during an email outage](aws-gcp/2026/12/2026-12-21.md) |
+| Secret Manager | [Google Cloud comparison in the AWS Secrets Manager lesson · scheduling rotation notifications](aws-gcp/2026/12/2026-12-24.md) |
 
 ## Daily lessons
 
 | Date | Azure & Microsoft | AWS & Google Cloud |
 | :--- | :--- | :--- |
-| 2026-12-24 | [Dynamics 365 Field Service](azure/2026/12/2026-12-24.md) | — |
+| 2026-12-24 | [Dynamics 365 Field Service](azure/2026/12/2026-12-24.md) | [AWS Secrets Manager](aws-gcp/2026/12/2026-12-24.md) |
 | 2026-12-23 | [Microsoft Power Automate](azure/2026/12/2026-12-23.md) | [Cloud Run jobs](aws-gcp/2026/12/2026-12-23.md) |
 | 2026-12-22 | [Apache Kafka on Azure Event Hubs](azure/2026/12/2026-12-22.md) | [Amazon DynamoDB](aws-gcp/2026/12/2026-12-22.md) |
 | 2026-12-21 | [Microsoft Fabric](azure/2026/12/2026-12-21.md) | [Pub/Sub](aws-gcp/2026/12/2026-12-21.md) |
