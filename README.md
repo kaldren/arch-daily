@@ -50,6 +50,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Service | Business question | Platform |
 | :--- | :--- | :--- |
 | [Microsoft Power Automate](azure/2026/12/2026-12-23.md) | How can a publisher get two sign-offs on the same artwork before printing? | Microsoft Power Platform |
+| [Dynamics 365 Field Service](azure/2026/12/2026-12-24.md) | How can a technician finish a visit while a hotel repair stays open? | Microsoft Dynamics 365 |
 
 ## 06 Compute and batch processing
 
@@ -70,6 +71,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Azure Databricks | [Removing duplicate receipts](azure/2026/12/2026-12-21-intro.md) |
 | Azure Event Hubs | [Keeping live monitoring and historical replay independent](azure/2026/12/2026-12-22.md) |
 | Cloud Run | [Running a job across 120 bakeries with limited parallelism](aws-gcp/2026/12/2026-12-23.md) |
+| Dynamics 365 Field Service | [Tracking one repair across two technician visits](azure/2026/12/2026-12-24.md) |
 | Firestore | [Google Cloud comparison in the Amazon DynamoDB lesson · handling competing claims with a transaction](aws-gcp/2026/12/2026-12-22.md) |
 | Gemini platform | [Google Cloud comparison in the Amazon Bedrock lesson](aws-gcp/2026/12/2026-12-21-intro.md) |
 | Microsoft Fabric | [Measuring on-time delivery by order and by box](azure/2026/12/2026-12-21.md) |
@@ -80,6 +82,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 
 | Date | Azure & Microsoft | AWS & Google Cloud |
 | :--- | :--- | :--- |
+| 2026-12-24 | [Dynamics 365 Field Service](azure/2026/12/2026-12-24.md) | — |
 | 2026-12-23 | [Microsoft Power Automate](azure/2026/12/2026-12-23.md) | [Cloud Run jobs](aws-gcp/2026/12/2026-12-23.md) |
 | 2026-12-22 | [Apache Kafka on Azure Event Hubs](azure/2026/12/2026-12-22.md) | [Amazon DynamoDB](aws-gcp/2026/12/2026-12-22.md) |
 | 2026-12-21 | [Microsoft Fabric](azure/2026/12/2026-12-21.md) | [Pub/Sub](aws-gcp/2026/12/2026-12-21.md) |
