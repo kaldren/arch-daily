@@ -26,6 +26,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | :--- | :--- | :--- |
 | [Azure Databricks](azure/2026/12/2026-12-21-intro.md) | Why did grocery sales double overnight? | Azure |
 | [Microsoft Fabric](azure/2026/12/2026-12-21.md) | Why did the courier report 98% on time while the supplier reported 80%? | Microsoft Fabric |
+| [BigQuery](aws-gcp/2026/12/2026-12-25.md) | Why might the station with fewer rentals need more bikes? | Google Cloud with AWS comparison |
 
 ## 02 AI and machine learning
 
@@ -72,6 +73,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | :--- | :--- |
 | Amazon Bedrock | [Summarizing support conversations](aws-gcp/2026/12/2026-12-21-intro.md) |
 | Amazon DynamoDB | [Using conditional writes to assign a job once](aws-gcp/2026/12/2026-12-22.md) |
+| Amazon Redshift Serverless | [AWS comparison in the BigQuery lesson · analyzing trips and bike availability](aws-gcp/2026/12/2026-12-25.md) |
 | Amazon Simple Notification Service (Amazon SNS) | [AWS comparison in the Pub/Sub lesson · sending each booking to multiple queues](aws-gcp/2026/12/2026-12-21.md) |
 | Amazon Simple Queue Service (Amazon SQS) | [AWS comparison in the Pub/Sub lesson · keeping a separate backlog per application](aws-gcp/2026/12/2026-12-21.md) |
 | Apache Kafka | [Replaying wind turbine readings on Azure](azure/2026/12/2026-12-22.md) |
@@ -79,6 +81,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | AWS Secrets Manager | [Rotating a ferry operator’s key without losing fare searches](aws-gcp/2026/12/2026-12-24.md) |
 | Azure Databricks | [Removing duplicate receipts](azure/2026/12/2026-12-21-intro.md) |
 | Azure Event Hubs | [Keeping live monitoring and historical replay independent](azure/2026/12/2026-12-22.md) |
+| BigQuery | [Finding hidden demand by comparing bike rentals with availability](aws-gcp/2026/12/2026-12-25.md) |
 | Cloud Run | [Running a job across 120 bakeries with limited parallelism](aws-gcp/2026/12/2026-12-23.md) |
 | Dynamics 365 Field Service | [Tracking one repair across two technician visits](azure/2026/12/2026-12-24.md) |
 | Firestore | [Google Cloud comparison in the Amazon DynamoDB lesson · handling competing claims with a transaction](aws-gcp/2026/12/2026-12-22.md) |
@@ -93,7 +96,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 
 | Date | Azure & Microsoft | AWS & Google Cloud |
 | :--- | :--- | :--- |
-| 2026-12-25 | [Foundry IQ](azure/2026/12/2026-12-25.md) | — |
+| 2026-12-25 | [Foundry IQ](azure/2026/12/2026-12-25.md) | [BigQuery](aws-gcp/2026/12/2026-12-25.md) |
 | 2026-12-24 | [Dynamics 365 Field Service](azure/2026/12/2026-12-24.md) | [AWS Secrets Manager](aws-gcp/2026/12/2026-12-24.md) |
 | 2026-12-23 | [Microsoft Power Automate](azure/2026/12/2026-12-23.md) | [Cloud Run jobs](aws-gcp/2026/12/2026-12-23.md) |
 | 2026-12-22 | [Apache Kafka on Azure Event Hubs](azure/2026/12/2026-12-22.md) | [Amazon DynamoDB](aws-gcp/2026/12/2026-12-22.md) |
