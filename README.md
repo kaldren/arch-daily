@@ -32,6 +32,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Service | Business question | Platform |
 | :--- | :--- | :--- |
 | [Amazon Bedrock](aws-gcp/2026/12/2026-12-21-intro.md) | How can a support agent catch up on 18 messages? | AWS with Google Cloud comparison |
+| [Foundry IQ](azure/2026/12/2026-12-25.md) | How can support find the right manual when customers describe a symptom in different words? | Azure |
 
 ## 03 Messaging and integration
 
@@ -81,6 +82,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Cloud Run | [Running a job across 120 bakeries with limited parallelism](aws-gcp/2026/12/2026-12-23.md) |
 | Dynamics 365 Field Service | [Tracking one repair across two technician visits](azure/2026/12/2026-12-24.md) |
 | Firestore | [Google Cloud comparison in the Amazon DynamoDB lesson · handling competing claims with a transaction](aws-gcp/2026/12/2026-12-22.md) |
+| Foundry IQ | [Combining product filters and hybrid search to find the right instructions](azure/2026/12/2026-12-25.md) |
 | Gemini platform | [Google Cloud comparison in the Amazon Bedrock lesson](aws-gcp/2026/12/2026-12-21-intro.md) |
 | Microsoft Fabric | [Measuring on-time delivery by order and by box](azure/2026/12/2026-12-21.md) |
 | Microsoft Power Automate | [Choosing the right approval rule for a print run](azure/2026/12/2026-12-23.md) |
@@ -91,6 +93,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 
 | Date | Azure & Microsoft | AWS & Google Cloud |
 | :--- | :--- | :--- |
+| 2026-12-25 | [Foundry IQ](azure/2026/12/2026-12-25.md) | — |
 | 2026-12-24 | [Dynamics 365 Field Service](azure/2026/12/2026-12-24.md) | [AWS Secrets Manager](aws-gcp/2026/12/2026-12-24.md) |
 | 2026-12-23 | [Microsoft Power Automate](azure/2026/12/2026-12-23.md) | [Cloud Run jobs](aws-gcp/2026/12/2026-12-23.md) |
 | 2026-12-22 | [Apache Kafka on Azure Event Hubs](azure/2026/12/2026-12-22.md) | [Amazon DynamoDB](aws-gcp/2026/12/2026-12-22.md) |
