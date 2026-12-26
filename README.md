@@ -17,6 +17,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | 05 | [Business applications and automation](#05-business-applications-and-automation) | How teams coordinate decisions and keep a record of the outcome |
 | 06 | [Compute and batch processing](#06-compute-and-batch-processing) | How to split work across tasks and protect shared systems |
 | 07 | [Security and access](#07-security-and-access) | How applications protect credentials and keep access working |
+| 08 | [Monitoring and operations](#08-monitoring-and-operations) | How teams detect failures and decide what needs attention |
 
 **Find a lesson** · [Service index](#service-index) · [Browse by date](#daily-lessons)
 
@@ -68,11 +69,18 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | :--- | :--- | :--- |
 | [AWS Secrets Manager](aws-gcp/2026/12/2026-12-24.md) | How can a travel agency change an access key without interrupting ferry searches? | AWS with Google Cloud comparison |
 
+## 08 Monitoring and operations
+
+| Service | Business question | Platform |
+| :--- | :--- | :--- |
+| [Amazon CloudWatch](aws-gcp/2026/12/2026-12-26.md) | How can a glassworks tell a perfect batch from a silent AI inspection system? | AWS with Google Cloud comparison |
+
 ## Service index
 
 | Service | Read about |
 | :--- | :--- |
 | Amazon Bedrock | [Summarizing support conversations](aws-gcp/2026/12/2026-12-21-intro.md) |
+| Amazon CloudWatch | [Spotting missing bottle inspections even when the defect count is zero](aws-gcp/2026/12/2026-12-26.md) |
 | Amazon DynamoDB | [Using conditional writes to assign a job once](aws-gcp/2026/12/2026-12-22.md) |
 | Amazon Redshift Serverless | [AWS comparison in the BigQuery lesson · analyzing trips and bike availability](aws-gcp/2026/12/2026-12-25.md) |
 | Amazon Simple Notification Service (Amazon SNS) | [AWS comparison in the Pub/Sub lesson · sending each booking to multiple queues](aws-gcp/2026/12/2026-12-21.md) |
@@ -84,6 +92,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Azure Databricks | [Removing duplicate receipts](azure/2026/12/2026-12-21-intro.md) |
 | Azure Event Hubs | [Keeping live monitoring and historical replay independent](azure/2026/12/2026-12-22.md) |
 | BigQuery | [Finding hidden demand by comparing bike rentals with availability](aws-gcp/2026/12/2026-12-25.md) |
+| Cloud Monitoring | [Google Cloud comparison in the Amazon CloudWatch lesson · detecting a missing signal from an inspection line](aws-gcp/2026/12/2026-12-26.md) |
 | Cloud Run | [Running a job across 120 bakeries with limited parallelism](aws-gcp/2026/12/2026-12-23.md) |
 | Dynamics 365 Field Service | [Tracking one repair across two technician visits](azure/2026/12/2026-12-24.md) |
 | Firestore | [Google Cloud comparison in the Amazon DynamoDB lesson · handling competing claims with a transaction](aws-gcp/2026/12/2026-12-22.md) |
@@ -98,7 +107,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 
 | Date | Azure & Microsoft | AWS & Google Cloud |
 | :--- | :--- | :--- |
-| 2026-12-26 | [Azure Blob Storage](azure/2026/12/2026-12-26.md) | — |
+| 2026-12-26 | [Azure Blob Storage](azure/2026/12/2026-12-26.md) | [Amazon CloudWatch](aws-gcp/2026/12/2026-12-26.md) |
 | 2026-12-25 | [Foundry IQ](azure/2026/12/2026-12-25.md) | [BigQuery](aws-gcp/2026/12/2026-12-25.md) |
 | 2026-12-24 | [Dynamics 365 Field Service](azure/2026/12/2026-12-24.md) | [AWS Secrets Manager](aws-gcp/2026/12/2026-12-24.md) |
 | 2026-12-23 | [Microsoft Power Automate](azure/2026/12/2026-12-23.md) | [Cloud Run jobs](aws-gcp/2026/12/2026-12-23.md) |
