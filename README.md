@@ -47,6 +47,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Service | Business question | Platform |
 | :--- | :--- | :--- |
 | [Amazon DynamoDB](aws-gcp/2026/12/2026-12-22.md) | How can dispatch stop two tow trucks from taking the same job? | AWS with Google Cloud comparison |
+| [Azure Blob Storage](azure/2026/12/2026-12-26.md) | How can a rental clerk retrieve the exact photo a customer saw at pickup? | Azure |
 
 ## 05 Business applications and automation
 
@@ -79,6 +80,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Apache Kafka | [Replaying wind turbine readings on Azure](azure/2026/12/2026-12-22.md) |
 | AWS Batch | [AWS comparison in the Cloud Run lesson · one child job per bakery](aws-gcp/2026/12/2026-12-23.md) |
 | AWS Secrets Manager | [Rotating a ferry operator’s key without losing fare searches](aws-gcp/2026/12/2026-12-24.md) |
+| Azure Blob Storage | [Keeping signed rental reports linked to the original inspection photo](azure/2026/12/2026-12-26.md) |
 | Azure Databricks | [Removing duplicate receipts](azure/2026/12/2026-12-21-intro.md) |
 | Azure Event Hubs | [Keeping live monitoring and historical replay independent](azure/2026/12/2026-12-22.md) |
 | BigQuery | [Finding hidden demand by comparing bike rentals with availability](aws-gcp/2026/12/2026-12-25.md) |
@@ -96,6 +98,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 
 | Date | Azure & Microsoft | AWS & Google Cloud |
 | :--- | :--- | :--- |
+| 2026-12-26 | [Azure Blob Storage](azure/2026/12/2026-12-26.md) | — |
 | 2026-12-25 | [Foundry IQ](azure/2026/12/2026-12-25.md) | [BigQuery](aws-gcp/2026/12/2026-12-25.md) |
 | 2026-12-24 | [Dynamics 365 Field Service](azure/2026/12/2026-12-24.md) | [AWS Secrets Manager](aws-gcp/2026/12/2026-12-24.md) |
 | 2026-12-23 | [Microsoft Power Automate](azure/2026/12/2026-12-23.md) | [Cloud Run jobs](aws-gcp/2026/12/2026-12-23.md) |
