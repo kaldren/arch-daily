@@ -26,9 +26,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Service | Business question | Platform |
 | :--- | :--- | :--- |
 | [Azure Databricks](azure/2026/12/2026-12-21-intro.md) | Why did grocery sales double overnight? | Azure |
-| [Microsoft Fabric](azure/2026/12/2026-12-21.md) | Why did the courier report 98% on time while the supplier reported 80%? | Microsoft Entra Conditional Access | [Requiring both a verified sign-in and a compliant device for payroll](azure/2026/12/2026-12-27.md) |
-| Microsoft Entra ID | [Verifying a payroll clerk’s sign-in before applying access rules](azure/2026/12/2026-12-27.md) |
-| Microsoft Fabric |
+| [Microsoft Fabric](azure/2026/12/2026-12-21.md) | Why did the courier report 98% on time while the supplier reported 80%? | Microsoft Fabric |
 | [BigQuery](aws-gcp/2026/12/2026-12-25.md) | Why might the station with fewer rentals need more bikes? | Google Cloud with AWS comparison |
 
 ## 02 AI and machine learning
@@ -101,6 +99,8 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Firestore | [Google Cloud comparison in the Amazon DynamoDB lesson · handling competing claims with a transaction](aws-gcp/2026/12/2026-12-22.md) |
 | Foundry IQ | [Combining product filters and hybrid search to find the right instructions](azure/2026/12/2026-12-25.md) |
 | Gemini platform | [Google Cloud comparison in the Amazon Bedrock lesson](aws-gcp/2026/12/2026-12-21-intro.md) |
+| Microsoft Entra Conditional Access | [Requiring both a verified sign-in and a compliant device for payroll](azure/2026/12/2026-12-27.md) |
+| Microsoft Entra ID | [Verifying a payroll clerk’s sign-in before applying access rules](azure/2026/12/2026-12-27.md) |
 | Microsoft Fabric | [Measuring on-time delivery by order and by box](azure/2026/12/2026-12-21.md) |
 | Microsoft Intune | [Reporting a laptop’s compliance status for payroll access](azure/2026/12/2026-12-27.md) |
 | Microsoft Power Automate | [Choosing the right approval rule for a print run](azure/2026/12/2026-12-23.md) |
