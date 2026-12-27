@@ -26,7 +26,9 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Service | Business question | Platform |
 | :--- | :--- | :--- |
 | [Azure Databricks](azure/2026/12/2026-12-21-intro.md) | Why did grocery sales double overnight? | Azure |
-| [Microsoft Fabric](azure/2026/12/2026-12-21.md) | Why did the courier report 98% on time while the supplier reported 80%? | Microsoft Fabric |
+| [Microsoft Fabric](azure/2026/12/2026-12-21.md) | Why did the courier report 98% on time while the supplier reported 80%? | Microsoft Entra Conditional Access | [Requiring both a verified sign-in and a compliant device for payroll](azure/2026/12/2026-12-27.md) |
+| Microsoft Entra ID | [Verifying a payroll clerk’s sign-in before applying access rules](azure/2026/12/2026-12-27.md) |
+| Microsoft Fabric |
 | [BigQuery](aws-gcp/2026/12/2026-12-25.md) | Why might the station with fewer rentals need more bikes? | Google Cloud with AWS comparison |
 
 ## 02 AI and machine learning
@@ -68,6 +70,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Service | Business question | Platform |
 | :--- | :--- | :--- |
 | [AWS Secrets Manager](aws-gcp/2026/12/2026-12-24.md) | How can a travel agency change an access key without interrupting ferry searches? | AWS with Google Cloud comparison |
+| [Microsoft Entra Conditional Access](azure/2026/12/2026-12-27.md) | Why can a payroll clerk pass a phone check and still be denied access on a borrowed laptop? | Microsoft Entra ID |
 
 ## 08 Monitoring and operations
 
@@ -99,6 +102,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Foundry IQ | [Combining product filters and hybrid search to find the right instructions](azure/2026/12/2026-12-25.md) |
 | Gemini platform | [Google Cloud comparison in the Amazon Bedrock lesson](aws-gcp/2026/12/2026-12-21-intro.md) |
 | Microsoft Fabric | [Measuring on-time delivery by order and by box](azure/2026/12/2026-12-21.md) |
+| Microsoft Intune | [Reporting a laptop’s compliance status for payroll access](azure/2026/12/2026-12-27.md) |
 | Microsoft Power Automate | [Choosing the right approval rule for a print run](azure/2026/12/2026-12-23.md) |
 | Pub/Sub | [Keeping ticket sales moving during an email outage](aws-gcp/2026/12/2026-12-21.md) |
 | Secret Manager | [Google Cloud comparison in the AWS Secrets Manager lesson · scheduling rotation notifications](aws-gcp/2026/12/2026-12-24.md) |
@@ -107,6 +111,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 
 | Date | Azure & Microsoft | AWS & Google Cloud |
 | :--- | :--- | :--- |
+| 2026-12-27 | [Microsoft Entra Conditional Access](azure/2026/12/2026-12-27.md) | — |
 | 2026-12-26 | [Azure Blob Storage](azure/2026/12/2026-12-26.md) | [Amazon CloudWatch](aws-gcp/2026/12/2026-12-26.md) |
 | 2026-12-25 | [Foundry IQ](azure/2026/12/2026-12-25.md) | [BigQuery](aws-gcp/2026/12/2026-12-25.md) |
 | 2026-12-24 | [Dynamics 365 Field Service](azure/2026/12/2026-12-24.md) | [AWS Secrets Manager](aws-gcp/2026/12/2026-12-24.md) |
