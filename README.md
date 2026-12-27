@@ -35,6 +35,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | :--- | :--- | :--- |
 | [Amazon Bedrock](aws-gcp/2026/12/2026-12-21-intro.md) | How can a support agent catch up on 18 messages? | AWS with Google Cloud comparison |
 | [Foundry IQ](azure/2026/12/2026-12-25.md) | How can support find the right manual when customers describe a symptom in different words? | Azure |
+| [Document AI](aws-gcp/2026/12/2026-12-27.md) | Why hold back €240 when the invoice matches the purchase order? | Google Cloud with AWS comparison |
 
 ## 03 Messaging and integration
 
@@ -86,6 +87,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Amazon Redshift Serverless | [AWS comparison in the BigQuery lesson · analyzing trips and bike availability](aws-gcp/2026/12/2026-12-25.md) |
 | Amazon Simple Notification Service (Amazon SNS) | [AWS comparison in the Pub/Sub lesson · sending each booking to multiple queues](aws-gcp/2026/12/2026-12-21.md) |
 | Amazon Simple Queue Service (Amazon SQS) | [AWS comparison in the Pub/Sub lesson · keeping a separate backlog per application](aws-gcp/2026/12/2026-12-21.md) |
+| Amazon Textract Core | [AWS comparison in the Document AI lesson · extracting invoice details and line items](aws-gcp/2026/12/2026-12-27.md) |
 | Apache Kafka | [Replaying wind turbine readings on Azure](azure/2026/12/2026-12-22.md) |
 | AWS Batch | [AWS comparison in the Cloud Run lesson · one child job per bakery](aws-gcp/2026/12/2026-12-23.md) |
 | AWS Secrets Manager | [Rotating a ferry operator’s key without losing fare searches](aws-gcp/2026/12/2026-12-24.md) |
@@ -95,6 +97,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | BigQuery | [Finding hidden demand by comparing bike rentals with availability](aws-gcp/2026/12/2026-12-25.md) |
 | Cloud Monitoring | [Google Cloud comparison in the Amazon CloudWatch lesson · detecting a missing signal from an inspection line](aws-gcp/2026/12/2026-12-26.md) |
 | Cloud Run | [Running a job across 120 bakeries with limited parallelism](aws-gcp/2026/12/2026-12-23.md) |
+| Document AI | [Using Invoice Parser to check billed quantities against deliveries](aws-gcp/2026/12/2026-12-27.md) |
 | Dynamics 365 Field Service | [Tracking one repair across two technician visits](azure/2026/12/2026-12-24.md) |
 | Firestore | [Google Cloud comparison in the Amazon DynamoDB lesson · handling competing claims with a transaction](aws-gcp/2026/12/2026-12-22.md) |
 | Foundry IQ | [Combining product filters and hybrid search to find the right instructions](azure/2026/12/2026-12-25.md) |
@@ -111,7 +114,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 
 | Date | Azure & Microsoft | AWS & Google Cloud |
 | :--- | :--- | :--- |
-| 2026-12-27 | [Microsoft Entra Conditional Access](azure/2026/12/2026-12-27.md) | — |
+| 2026-12-27 | [Microsoft Entra Conditional Access](azure/2026/12/2026-12-27.md) | [Document AI](aws-gcp/2026/12/2026-12-27.md) |
 | 2026-12-26 | [Azure Blob Storage](azure/2026/12/2026-12-26.md) | [Amazon CloudWatch](aws-gcp/2026/12/2026-12-26.md) |
 | 2026-12-25 | [Foundry IQ](azure/2026/12/2026-12-25.md) | [BigQuery](aws-gcp/2026/12/2026-12-25.md) |
 | 2026-12-24 | [Dynamics 365 Field Service](azure/2026/12/2026-12-24.md) | [AWS Secrets Manager](aws-gcp/2026/12/2026-12-24.md) |
