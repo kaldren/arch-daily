@@ -43,6 +43,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | :--- | :--- | :--- |
 | [Pub/Sub](aws-gcp/2026/12/2026-12-21.md) | Can a theatre keep selling tickets when email goes down? | Google Cloud with AWS comparison |
 | [Apache Kafka on Azure Event Hubs](azure/2026/12/2026-12-22.md) | How can engineers replay a turbine fault without interrupting live monitoring? | Azure |
+| [Azure API Management](azure/2026/12/2026-12-28.md) | How can a parts distributor slow one chain’s catalog scan while other shops check stock? | Azure |
 
 ## 04 Databases and storage
 
@@ -91,6 +92,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Apache Kafka | [Replaying wind turbine readings on Azure](azure/2026/12/2026-12-22.md) |
 | AWS Batch | [AWS comparison in the Cloud Run lesson · one child job per bakery](aws-gcp/2026/12/2026-12-23.md) |
 | AWS Secrets Manager | [Rotating a ferry operator’s key without losing fare searches](aws-gcp/2026/12/2026-12-24.md) |
+| Azure API Management | [Setting separate request limits for repair chains and background catalog scans](azure/2026/12/2026-12-28.md) |
 | Azure Blob Storage | [Keeping signed rental reports linked to the original inspection photo](azure/2026/12/2026-12-26.md) |
 | Azure Databricks | [Removing duplicate receipts](azure/2026/12/2026-12-21-intro.md) |
 | Azure Event Hubs | [Keeping live monitoring and historical replay independent](azure/2026/12/2026-12-22.md) |
@@ -114,6 +116,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 
 | Date | Azure & Microsoft | AWS & Google Cloud |
 | :--- | :--- | :--- |
+| 2026-12-28 | [Azure API Management](azure/2026/12/2026-12-28.md) | — |
 | 2026-12-27 | [Microsoft Entra Conditional Access](azure/2026/12/2026-12-27.md) | [Document AI](aws-gcp/2026/12/2026-12-27.md) |
 | 2026-12-26 | [Azure Blob Storage](azure/2026/12/2026-12-26.md) | [Amazon CloudWatch](aws-gcp/2026/12/2026-12-26.md) |
 | 2026-12-25 | [Foundry IQ](azure/2026/12/2026-12-25.md) | [BigQuery](aws-gcp/2026/12/2026-12-25.md) |
