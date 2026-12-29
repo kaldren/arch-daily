@@ -53,6 +53,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | :--- | :--- | :--- |
 | [Amazon DynamoDB](aws-gcp/2026/12/2026-12-22.md) | How can dispatch stop two tow trucks from taking the same job? | AWS with Google Cloud comparison |
 | [Azure Blob Storage](azure/2026/12/2026-12-26.md) | How can a rental clerk retrieve the exact photo a customer saw at pickup? | Azure |
+| [Cloud SQL for PostgreSQL](aws-gcp/2026/12/2026-12-29.md) | How can dispatch recover erased delivery instructions without losing 12 new orders? | Google Cloud with AWS comparison |
 
 ## 05 Business applications and automation
 
@@ -87,6 +88,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Amazon Bedrock | [Summarizing support conversations](aws-gcp/2026/12/2026-12-21-intro.md) |
 | Amazon CloudWatch | [Spotting missing bottle inspections even when the defect count is zero](aws-gcp/2026/12/2026-12-26.md) |
 | Amazon DynamoDB | [Using conditional writes to assign a job once](aws-gcp/2026/12/2026-12-22.md) |
+| Amazon RDS for PostgreSQL | [AWS comparison in the Cloud SQL for PostgreSQL lesson · restoring a separate database for selective repairs](aws-gcp/2026/12/2026-12-29.md) |
 | Amazon Redshift Serverless | [AWS comparison in the BigQuery lesson · analyzing trips and bike availability](aws-gcp/2026/12/2026-12-25.md) |
 | Amazon Simple Notification Service (Amazon SNS) | [AWS comparison in the Pub/Sub lesson · sending each booking to multiple queues](aws-gcp/2026/12/2026-12-21.md) |
 | Amazon Simple Queue Service (Amazon SQS) | [AWS comparison in the Pub/Sub lesson · keeping a separate backlog per application](aws-gcp/2026/12/2026-12-21.md) |
@@ -102,6 +104,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | BigQuery | [Finding hidden demand by comparing bike rentals with availability](aws-gcp/2026/12/2026-12-25.md) |
 | Cloud Monitoring | [Google Cloud comparison in the Amazon CloudWatch lesson · detecting a missing signal from an inspection line](aws-gcp/2026/12/2026-12-26.md) |
 | Cloud Run | [Running a job across 120 bakeries with limited parallelism](aws-gcp/2026/12/2026-12-23.md) |
+| Cloud SQL for PostgreSQL | [Recovering delivery notes from an earlier database copy while keeping new orders](aws-gcp/2026/12/2026-12-29.md) |
 | Document AI | [Using Invoice Parser to check billed quantities against deliveries](aws-gcp/2026/12/2026-12-27.md) |
 | Dynamics 365 Field Service | [Tracking one repair across two technician visits](azure/2026/12/2026-12-24.md) |
 | Firestore | [Google Cloud comparison in the Amazon DynamoDB lesson · handling competing claims with a transaction](aws-gcp/2026/12/2026-12-22.md) |
@@ -122,7 +125,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 
 | Date | Azure & Microsoft | AWS & Google Cloud |
 | :--- | :--- | :--- |
-| 2026-12-29 | [Snowflake](azure/2026/12/2026-12-29.md) | — |
+| 2026-12-29 | [Snowflake](azure/2026/12/2026-12-29.md) | [Cloud SQL for PostgreSQL](aws-gcp/2026/12/2026-12-29.md) |
 | 2026-12-28 | [Azure API Management](azure/2026/12/2026-12-28.md) | [AWS Step Functions](aws-gcp/2026/12/2026-12-28.md) |
 | 2026-12-27 | [Microsoft Entra Conditional Access](azure/2026/12/2026-12-27.md) | [Document AI](aws-gcp/2026/12/2026-12-27.md) |
 | 2026-12-26 | [Azure Blob Storage](azure/2026/12/2026-12-26.md) | [Amazon CloudWatch](aws-gcp/2026/12/2026-12-26.md) |
