@@ -68,6 +68,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Service | Business question | Platform |
 | :--- | :--- | :--- |
 | [Cloud Run jobs](aws-gcp/2026/12/2026-12-23.md) | How can 120 bakeries get their plans in 30 minutes without overloading the stock database? | Google Cloud with AWS comparison |
+| [AWS Lambda Event Functions](aws-gcp/2026/12/2026-12-30.md) | How can editors browse 3,000 new photos while the originals stay private? | AWS with Google Cloud comparison |
 
 ## 07 Security and access
 
@@ -93,9 +94,11 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Amazon Redshift Serverless | [AWS comparison in the BigQuery lesson · analyzing trips and bike availability](aws-gcp/2026/12/2026-12-25.md) |
 | Amazon Simple Notification Service (Amazon SNS) | [AWS comparison in the Pub/Sub lesson · sending each booking to multiple queues](aws-gcp/2026/12/2026-12-21.md) |
 | Amazon Simple Queue Service (Amazon SQS) | [AWS comparison in the Pub/Sub lesson · keeping a separate backlog per application](aws-gcp/2026/12/2026-12-21.md) |
+| Amazon Simple Storage Service (Amazon S3) | [Keeping original photos and catalog previews in separate buckets](aws-gcp/2026/12/2026-12-30.md) |
 | Amazon Textract Core | [AWS comparison in the Document AI lesson · extracting invoice details and line items](aws-gcp/2026/12/2026-12-27.md) |
 | Apache Kafka | [Replaying wind turbine readings on Azure](azure/2026/12/2026-12-22.md) |
 | AWS Batch | [AWS comparison in the Cloud Run lesson · one child job per bakery](aws-gcp/2026/12/2026-12-23.md) |
+| AWS Lambda Event Functions | [Resizing uploaded photos without triggering a loop](aws-gcp/2026/12/2026-12-30.md) |
 | AWS Secrets Manager | [Rotating a ferry operator’s key without losing fare searches](aws-gcp/2026/12/2026-12-24.md) |
 | AWS Step Functions | [Waiting for a guitar inspection and handling a lost refund confirmation](aws-gcp/2026/12/2026-12-28.md) |
 | Azure API Management | [Setting separate request limits for repair chains and background catalog scans](azure/2026/12/2026-12-28.md) |
@@ -106,7 +109,9 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | BigQuery | [Finding hidden demand by comparing bike rentals with availability](aws-gcp/2026/12/2026-12-25.md) |
 | Cloud Monitoring | [Google Cloud comparison in the Amazon CloudWatch lesson · detecting a missing signal from an inspection line](aws-gcp/2026/12/2026-12-26.md) |
 | Cloud Run | [Running a job across 120 bakeries with limited parallelism](aws-gcp/2026/12/2026-12-23.md) |
+| Cloud Run functions | [Google Cloud comparison in the AWS Lambda Event Functions lesson · creating previews on upload](aws-gcp/2026/12/2026-12-30.md) |
 | Cloud SQL for PostgreSQL | [Recovering delivery notes from an earlier database copy while keeping new orders](aws-gcp/2026/12/2026-12-29.md) |
+| Cloud Storage | [Google Cloud comparison in the AWS Lambda Event Functions lesson · separating original photos from previews](aws-gcp/2026/12/2026-12-30.md) |
 | Document AI | [Using Invoice Parser to check billed quantities against deliveries](aws-gcp/2026/12/2026-12-27.md) |
 | Dynamics 365 Field Service | [Tracking one repair across two technician visits](azure/2026/12/2026-12-24.md) |
 | Firestore | [Google Cloud comparison in the Amazon DynamoDB lesson · handling competing claims with a transaction](aws-gcp/2026/12/2026-12-22.md) |
@@ -127,7 +132,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 
 | Date | Azure & Microsoft | AWS & Google Cloud |
 | :--- | :--- | :--- |
-| 2026-12-30 | [Azure Machine Learning](azure/2026/12/2026-12-30.md) | — |
+| 2026-12-30 | [Azure Machine Learning](azure/2026/12/2026-12-30.md) | [AWS Lambda Event Functions](aws-gcp/2026/12/2026-12-30.md) |
 | 2026-12-29 | [Snowflake](azure/2026/12/2026-12-29.md) | [Cloud SQL for PostgreSQL](aws-gcp/2026/12/2026-12-29.md) |
 | 2026-12-28 | [Azure API Management](azure/2026/12/2026-12-28.md) | [AWS Step Functions](aws-gcp/2026/12/2026-12-28.md) |
 | 2026-12-27 | [Microsoft Entra Conditional Access](azure/2026/12/2026-12-27.md) | [Document AI](aws-gcp/2026/12/2026-12-27.md) |
