@@ -37,6 +37,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | [Amazon Bedrock](aws-gcp/2026/12/2026-12-21-intro.md) | How can a support agent catch up on 18 messages? | AWS with Google Cloud comparison |
 | [Foundry IQ](azure/2026/12/2026-12-25.md) | How can support find the right manual when customers describe a symptom in different words? | Azure |
 | [Document AI](aws-gcp/2026/12/2026-12-27.md) | Why hold back €240 when the invoice matches the purchase order? | Google Cloud with AWS comparison |
+| [Azure Machine Learning](azure/2026/12/2026-12-30.md) | How can a kitchen test a new pickup estimate without changing what customers see? | Azure |
 
 ## 03 Messaging and integration
 
@@ -101,6 +102,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Azure Blob Storage | [Keeping signed rental reports linked to the original inspection photo](azure/2026/12/2026-12-26.md) |
 | Azure Databricks | [Removing duplicate receipts](azure/2026/12/2026-12-21-intro.md) |
 | Azure Event Hubs | [Keeping live monitoring and historical replay independent](azure/2026/12/2026-12-22.md) |
+| Azure Machine Learning | [Mirroring live lunch orders to compare two pickup estimates](azure/2026/12/2026-12-30.md) |
 | BigQuery | [Finding hidden demand by comparing bike rentals with availability](aws-gcp/2026/12/2026-12-25.md) |
 | Cloud Monitoring | [Google Cloud comparison in the Amazon CloudWatch lesson · detecting a missing signal from an inspection line](aws-gcp/2026/12/2026-12-26.md) |
 | Cloud Run | [Running a job across 120 bakeries with limited parallelism](aws-gcp/2026/12/2026-12-23.md) |
@@ -125,6 +127,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 
 | Date | Azure & Microsoft | AWS & Google Cloud |
 | :--- | :--- | :--- |
+| 2026-12-30 | [Azure Machine Learning](azure/2026/12/2026-12-30.md) | — |
 | 2026-12-29 | [Snowflake](azure/2026/12/2026-12-29.md) | [Cloud SQL for PostgreSQL](aws-gcp/2026/12/2026-12-29.md) |
 | 2026-12-28 | [Azure API Management](azure/2026/12/2026-12-28.md) | [AWS Step Functions](aws-gcp/2026/12/2026-12-28.md) |
 | 2026-12-27 | [Microsoft Entra Conditional Access](azure/2026/12/2026-12-27.md) | [Document AI](aws-gcp/2026/12/2026-12-27.md) |
