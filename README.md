@@ -62,6 +62,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | :--- | :--- | :--- |
 | [Microsoft Power Automate](azure/2026/12/2026-12-23.md) | How can a publisher get two sign-offs on the same artwork before printing? | Microsoft Power Platform |
 | [Dynamics 365 Field Service](azure/2026/12/2026-12-24.md) | How can a technician finish a visit while a hotel repair stays open? | Microsoft Dynamics 365 |
+| [Microsoft Dataverse](azure/2026/12/2026-12-31.md) | How can an auction house keep a damage report attached to the right lot 42? | Microsoft Power Platform |
 
 ## 06 Compute and batch processing
 
@@ -117,10 +118,12 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Firestore | [Google Cloud comparison in the Amazon DynamoDB lesson · handling competing claims with a transaction](aws-gcp/2026/12/2026-12-22.md) |
 | Foundry IQ | [Combining product filters and hybrid search to find the right instructions](azure/2026/12/2026-12-25.md) |
 | Gemini platform | [Google Cloud comparison in the Amazon Bedrock lesson](aws-gcp/2026/12/2026-12-21-intro.md) |
+| Microsoft Dataverse | [Using a sale ID and lot number to match auction records across apps](azure/2026/12/2026-12-31.md) |
 | Microsoft Entra Conditional Access | [Requiring both a verified sign-in and a compliant device for payroll](azure/2026/12/2026-12-27.md) |
 | Microsoft Entra ID | [Verifying a payroll clerk’s sign-in before applying access rules](azure/2026/12/2026-12-27.md) |
 | Microsoft Fabric | [Measuring on-time delivery by order and by box](azure/2026/12/2026-12-21.md) |
 | Microsoft Intune | [Reporting a laptop’s compliance status for payroll access](azure/2026/12/2026-12-27.md) |
+| Microsoft Power Apps | [Recording a vase inspection in a mobile app linked to Microsoft Dataverse](azure/2026/12/2026-12-31.md) |
 | Microsoft Power Automate | [Choosing the right approval rule for a print run](azure/2026/12/2026-12-23.md) |
 | Power BI | [Using DirectQuery to check baggage transfers in the Snowflake lesson](azure/2026/12/2026-12-29.md) |
 | Pub/Sub | [Keeping ticket sales moving during an email outage](aws-gcp/2026/12/2026-12-21.md) |
@@ -132,6 +135,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 
 | Date | Azure & Microsoft | AWS & Google Cloud |
 | :--- | :--- | :--- |
+| 2026-12-31 | [Microsoft Dataverse](azure/2026/12/2026-12-31.md) | — |
 | 2026-12-30 | [Azure Machine Learning](azure/2026/12/2026-12-30.md) | [AWS Lambda Event Functions](aws-gcp/2026/12/2026-12-30.md) |
 | 2026-12-29 | [Snowflake](azure/2026/12/2026-12-29.md) | [Cloud SQL for PostgreSQL](aws-gcp/2026/12/2026-12-29.md) |
 | 2026-12-28 | [Azure API Management](azure/2026/12/2026-12-28.md) | [AWS Step Functions](aws-gcp/2026/12/2026-12-28.md) |
