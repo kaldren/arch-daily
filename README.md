@@ -77,6 +77,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | :--- | :--- | :--- |
 | [AWS Secrets Manager](aws-gcp/2026/12/2026-12-24.md) | How can a travel agency change an access key without interrupting ferry searches? | AWS with Google Cloud comparison |
 | [Microsoft Entra Conditional Access](azure/2026/12/2026-12-27.md) | Why can a payroll clerk pass a phone check and still be denied access on a borrowed laptop? | Microsoft Entra ID |
+| [Sensitive Data Protection](aws-gcp/2026/12/2026-12-31.md) | How can a charging network remove a driver’s details from an AI report and keep the E17 error code? | Google Cloud with AWS comparison |
 
 ## 08 Monitoring and operations
 
@@ -90,6 +91,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | :--- | :--- |
 | Amazon Bedrock | [Summarizing support conversations](aws-gcp/2026/12/2026-12-21-intro.md) |
 | Amazon CloudWatch | [Spotting missing bottle inspections even when the defect count is zero](aws-gcp/2026/12/2026-12-26.md) |
+| Amazon Comprehend | [AWS comparison in the Sensitive Data Protection lesson · redacting personal information from complaints](aws-gcp/2026/12/2026-12-31.md) |
 | Amazon DynamoDB | [Using conditional writes to assign a job once](aws-gcp/2026/12/2026-12-22.md) |
 | Amazon RDS for PostgreSQL | [AWS comparison in the Cloud SQL for PostgreSQL lesson · restoring a separate database for selective repairs](aws-gcp/2026/12/2026-12-29.md) |
 | Amazon Redshift Serverless | [AWS comparison in the BigQuery lesson · analyzing trips and bike availability](aws-gcp/2026/12/2026-12-25.md) |
@@ -128,6 +130,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Power BI | [Using DirectQuery to check baggage transfers in the Snowflake lesson](azure/2026/12/2026-12-29.md) |
 | Pub/Sub | [Keeping ticket sales moving during an email outage](aws-gcp/2026/12/2026-12-21.md) |
 | Secret Manager | [Google Cloud comparison in the AWS Secrets Manager lesson · scheduling rotation notifications](aws-gcp/2026/12/2026-12-24.md) |
+| Sensitive Data Protection | [Removing email addresses and member IDs while preserving charger fault codes](aws-gcp/2026/12/2026-12-31.md) |
 | Snowflake | [Separating airport reports from heavy analysis with virtual warehouses on Azure](azure/2026/12/2026-12-29.md) |
 | Workflows | [Google Cloud comparison in the AWS Step Functions lesson · resuming a return after inspection](aws-gcp/2026/12/2026-12-28.md) |
 
@@ -135,7 +138,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 
 | Date | Azure & Microsoft | AWS & Google Cloud |
 | :--- | :--- | :--- |
-| 2026-12-31 | [Microsoft Dataverse](azure/2026/12/2026-12-31.md) | — |
+| 2026-12-31 | [Microsoft Dataverse](azure/2026/12/2026-12-31.md) | [Sensitive Data Protection](aws-gcp/2026/12/2026-12-31.md) |
 | 2026-12-30 | [Azure Machine Learning](azure/2026/12/2026-12-30.md) | [AWS Lambda Event Functions](aws-gcp/2026/12/2026-12-30.md) |
 | 2026-12-29 | [Snowflake](azure/2026/12/2026-12-29.md) | [Cloud SQL for PostgreSQL](aws-gcp/2026/12/2026-12-29.md) |
 | 2026-12-28 | [Azure API Management](azure/2026/12/2026-12-28.md) | [AWS Step Functions](aws-gcp/2026/12/2026-12-28.md) |
