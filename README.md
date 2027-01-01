@@ -47,6 +47,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | [Apache Kafka on Azure Event Hubs](azure/2026/12/2026-12-22.md) | How can engineers replay a turbine fault without interrupting live monitoring? | Azure |
 | [Azure API Management](azure/2026/12/2026-12-28.md) | How can a parts distributor slow one chain’s catalog scan while other shops check stock? | Azure |
 | [AWS Step Functions](aws-gcp/2026/12/2026-12-28.md) | How can a music shop wait for inspection and refund a returned guitar only once? | AWS with Google Cloud comparison |
+| [Azure Service Bus](azure/2027/01/2027-01-01.md) | How can 2,400 runners see their finish times while certificates are still being made? | Azure |
 
 ## 04 Databases and storage
 
@@ -109,6 +110,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Azure Databricks | [Removing duplicate receipts](azure/2026/12/2026-12-21-intro.md) |
 | Azure Event Hubs | [Keeping live monitoring and historical replay independent](azure/2026/12/2026-12-22.md) |
 | Azure Machine Learning | [Mirroring live lunch orders to compare two pickup estimates](azure/2026/12/2026-12-30.md) |
+| Azure Service Bus | [Sharing race certificate requests across workers and safely retrying unfinished jobs](azure/2027/01/2027-01-01.md) |
 | BigQuery | [Finding hidden demand by comparing bike rentals with availability](aws-gcp/2026/12/2026-12-25.md) |
 | Cloud Monitoring | [Google Cloud comparison in the Amazon CloudWatch lesson · detecting a missing signal from an inspection line](aws-gcp/2026/12/2026-12-26.md) |
 | Cloud Run | [Running a job across 120 bakeries with limited parallelism](aws-gcp/2026/12/2026-12-23.md) |
@@ -138,6 +140,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 
 | Date | Azure & Microsoft | AWS & Google Cloud |
 | :--- | :--- | :--- |
+| 2027-01-01 | [Azure Service Bus](azure/2027/01/2027-01-01.md) | — |
 | 2026-12-31 | [Microsoft Dataverse](azure/2026/12/2026-12-31.md) | [Sensitive Data Protection](aws-gcp/2026/12/2026-12-31.md) |
 | 2026-12-30 | [Azure Machine Learning](azure/2026/12/2026-12-30.md) | [AWS Lambda Event Functions](aws-gcp/2026/12/2026-12-30.md) |
 | 2026-12-29 | [Snowflake](azure/2026/12/2026-12-29.md) | [Cloud SQL for PostgreSQL](aws-gcp/2026/12/2026-12-29.md) |
