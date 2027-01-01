@@ -18,6 +18,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | 06 | [Compute and batch processing](#06-compute-and-batch-processing) | How to split work across tasks and protect shared systems |
 | 07 | [Security and access](#07-security-and-access) | How applications protect credentials and keep access working |
 | 08 | [Monitoring and operations](#08-monitoring-and-operations) | How teams detect failures and decide what needs attention |
+| 09 | [Networking and content delivery](#09-networking-and-content-delivery) | How nearby servers deliver content and decide which requests can share a copy |
 
 **Find a lesson** · [Service index](#service-index) · [Browse by date](#daily-lessons)
 
@@ -86,11 +87,18 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | :--- | :--- | :--- |
 | [Amazon CloudWatch](aws-gcp/2026/12/2026-12-26.md) | How can a glassworks tell a perfect batch from a silent AI inspection system? | AWS with Google Cloud comparison |
 
+## 09 Networking and content delivery
+
+| Service | Business question | Platform |
+| :--- | :--- | :--- |
+| [Amazon CloudFront](aws-gcp/2027/01/2027-01-01.md) | Why does a museum visitor hear English after choosing Spanish? | AWS with Google Cloud comparison |
+
 ## Service index
 
 | Service | Read about |
 | :--- | :--- |
 | Amazon Bedrock | [Summarizing support conversations](aws-gcp/2026/12/2026-12-21-intro.md) |
+| Amazon CloudFront | [Keeping museum recordings separate by language and edition](aws-gcp/2027/01/2027-01-01.md) |
 | Amazon CloudWatch | [Spotting missing bottle inspections even when the defect count is zero](aws-gcp/2026/12/2026-12-26.md) |
 | Amazon Comprehend | [AWS comparison in the Sensitive Data Protection lesson · redacting personal information from complaints](aws-gcp/2026/12/2026-12-31.md) |
 | Amazon DynamoDB | [Using conditional writes to assign a job once](aws-gcp/2026/12/2026-12-22.md) |
@@ -112,6 +120,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Azure Machine Learning | [Mirroring live lunch orders to compare two pickup estimates](azure/2026/12/2026-12-30.md) |
 | Azure Service Bus | [Sharing race certificate requests across workers and safely retrying unfinished jobs](azure/2027/01/2027-01-01.md) |
 | BigQuery | [Finding hidden demand by comparing bike rentals with availability](aws-gcp/2026/12/2026-12-25.md) |
+| Cloud CDN | [Google Cloud comparison in the Amazon CloudFront lesson · caching each language under a separate file path](aws-gcp/2027/01/2027-01-01.md) |
 | Cloud Monitoring | [Google Cloud comparison in the Amazon CloudWatch lesson · detecting a missing signal from an inspection line](aws-gcp/2026/12/2026-12-26.md) |
 | Cloud Run | [Running a job across 120 bakeries with limited parallelism](aws-gcp/2026/12/2026-12-23.md) |
 | Cloud Run functions | [Google Cloud comparison in the AWS Lambda Event Functions lesson · creating previews on upload](aws-gcp/2026/12/2026-12-30.md) |
@@ -140,7 +149,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 
 | Date | Azure & Microsoft | AWS & Google Cloud |
 | :--- | :--- | :--- |
-| 2027-01-01 | [Azure Service Bus](azure/2027/01/2027-01-01.md) | — |
+| 2027-01-01 | [Azure Service Bus](azure/2027/01/2027-01-01.md) | [Amazon CloudFront](aws-gcp/2027/01/2027-01-01.md) |
 | 2026-12-31 | [Microsoft Dataverse](azure/2026/12/2026-12-31.md) | [Sensitive Data Protection](aws-gcp/2026/12/2026-12-31.md) |
 | 2026-12-30 | [Azure Machine Learning](azure/2026/12/2026-12-30.md) | [AWS Lambda Event Functions](aws-gcp/2026/12/2026-12-30.md) |
 | 2026-12-29 | [Snowflake](azure/2026/12/2026-12-29.md) | [Cloud SQL for PostgreSQL](aws-gcp/2026/12/2026-12-29.md) |
