@@ -30,6 +30,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | [Microsoft Fabric](azure/2026/12/2026-12-21.md) | Why did the courier report 98% on time while the supplier reported 80%? | Microsoft Fabric |
 | [BigQuery](aws-gcp/2026/12/2026-12-25.md) | Why might the station with fewer rentals need more bikes? | Google Cloud with AWS comparison |
 | [Snowflake](azure/2026/12/2026-12-29.md) | Why does a baggage report take a minute when the query runs in two seconds? | Azure |
+| [Dataflow](aws-gcp/2027/01/2027-01-02.md) | Why did a solar production total rise from 880 to 950 kWh after the quarter hour ended? | Google Cloud with AWS comparison |
 
 ## 02 AI and machine learning
 
@@ -103,6 +104,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Amazon CloudWatch | [Spotting missing bottle inspections even when the defect count is zero](aws-gcp/2026/12/2026-12-26.md) |
 | Amazon Comprehend | [AWS comparison in the Sensitive Data Protection lesson · redacting personal information from complaints](aws-gcp/2026/12/2026-12-31.md) |
 | Amazon DynamoDB | [Using conditional writes to assign a job once](aws-gcp/2026/12/2026-12-22.md) |
+| Amazon Managed Service for Apache Flink | [AWS comparison in the Dataflow lesson · updating totals when meter readings arrive late](aws-gcp/2027/01/2027-01-02.md) |
 | Amazon RDS for PostgreSQL | [AWS comparison in the Cloud SQL for PostgreSQL lesson · restoring a separate database for selective repairs](aws-gcp/2026/12/2026-12-29.md) |
 | Amazon Redshift Serverless | [AWS comparison in the BigQuery lesson · analyzing trips and bike availability](aws-gcp/2026/12/2026-12-25.md) |
 | Amazon Simple Notification Service (Amazon SNS) | [AWS comparison in the Pub/Sub lesson · sending each booking to multiple queues](aws-gcp/2026/12/2026-12-21.md) |
@@ -128,6 +130,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Cloud Run functions | [Google Cloud comparison in the AWS Lambda Event Functions lesson · creating previews on upload](aws-gcp/2026/12/2026-12-30.md) |
 | Cloud SQL for PostgreSQL | [Recovering delivery notes from an earlier database copy while keeping new orders](aws-gcp/2026/12/2026-12-29.md) |
 | Cloud Storage | [Google Cloud comparison in the AWS Lambda Event Functions lesson · separating original photos from previews](aws-gcp/2026/12/2026-12-30.md) |
+| Dataflow | [Grouping solar readings by measurement time and correcting a live total](aws-gcp/2027/01/2027-01-02.md) |
 | Document AI | [Using Invoice Parser to check billed quantities against deliveries](aws-gcp/2026/12/2026-12-27.md) |
 | Dynamics 365 Field Service | [Tracking one repair across two technician visits](azure/2026/12/2026-12-24.md) |
 | Firestore | [Google Cloud comparison in the Amazon DynamoDB lesson · handling competing claims with a transaction](aws-gcp/2026/12/2026-12-22.md) |
@@ -151,7 +154,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 
 | Date | Azure & Microsoft | AWS & Google Cloud |
 | :--- | :--- | :--- |
-| 2027-01-02 | [Azure App Configuration](azure/2027/01/2027-01-02.md) | — |
+| 2027-01-02 | [Azure App Configuration](azure/2027/01/2027-01-02.md) | [Dataflow](aws-gcp/2027/01/2027-01-02.md) |
 | 2027-01-01 | [Azure Service Bus](azure/2027/01/2027-01-01.md) | [Amazon CloudFront](aws-gcp/2027/01/2027-01-01.md) |
 | 2026-12-31 | [Microsoft Dataverse](azure/2026/12/2026-12-31.md) | [Sensitive Data Protection](aws-gcp/2026/12/2026-12-31.md) |
 | 2026-12-30 | [Azure Machine Learning](azure/2026/12/2026-12-30.md) | [AWS Lambda Event Functions](aws-gcp/2026/12/2026-12-30.md) |
