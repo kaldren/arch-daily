@@ -86,6 +86,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | Service | Business question | Platform |
 | :--- | :--- | :--- |
 | [Amazon CloudWatch](aws-gcp/2026/12/2026-12-26.md) | How can a glassworks tell a perfect batch from a silent AI inspection system? | AWS with Google Cloud comparison |
+| [Azure App Configuration](azure/2027/01/2027-01-02.md) | How can one branch test new pricing while every branch honors a €184 quote? | Azure |
 
 ## 09 Networking and content delivery
 
@@ -114,6 +115,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 | AWS Secrets Manager | [Rotating a ferry operator’s key without losing fare searches](aws-gcp/2026/12/2026-12-24.md) |
 | AWS Step Functions | [Waiting for a guitar inspection and handling a lost refund confirmation](aws-gcp/2026/12/2026-12-28.md) |
 | Azure API Management | [Setting separate request limits for repair chains and background catalog scans](azure/2026/12/2026-12-28.md) |
+| Azure App Configuration | [Rolling out a pricing rule by branch while preserving issued quotes](azure/2027/01/2027-01-02.md) |
 | Azure Blob Storage | [Keeping signed rental reports linked to the original inspection photo](azure/2026/12/2026-12-26.md) |
 | Azure Databricks | [Removing duplicate receipts](azure/2026/12/2026-12-21-intro.md) |
 | Azure Event Hubs | [Keeping live monitoring and historical replay independent](azure/2026/12/2026-12-22.md) |
@@ -149,6 +151,7 @@ Each lesson takes up to five minutes. Follow a fictional business through a simp
 
 | Date | Azure & Microsoft | AWS & Google Cloud |
 | :--- | :--- | :--- |
+| 2027-01-02 | [Azure App Configuration](azure/2027/01/2027-01-02.md) | — |
 | 2027-01-01 | [Azure Service Bus](azure/2027/01/2027-01-01.md) | [Amazon CloudFront](aws-gcp/2027/01/2027-01-01.md) |
 | 2026-12-31 | [Microsoft Dataverse](azure/2026/12/2026-12-31.md) | [Sensitive Data Protection](aws-gcp/2026/12/2026-12-31.md) |
 | 2026-12-30 | [Azure Machine Learning](azure/2026/12/2026-12-30.md) | [AWS Lambda Event Functions](aws-gcp/2026/12/2026-12-30.md) |
